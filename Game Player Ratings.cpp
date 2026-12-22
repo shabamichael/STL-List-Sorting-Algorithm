@@ -45,10 +45,13 @@ int main()
 	for (it = playerScore.begin(); it != playerScore.end(); it++) {
 		int score = *it;
 		if (score >= 1 && score <= 125) {
-			lowerScore.push_back(score);
+			//lowerScore.push_back(score);
+			scoreInSortedOrderedList(score, lowerScore);
 		}
 		else if (score >= 126 && score <= 250)
-			highScore.push_back(score);
+			//highScore.push_back(score);
+			scoreInSortedOrderedList(score, highScore);
+
 	}
 	cout << "Low Score : \n";
 	displayRatings(lowerScore);
